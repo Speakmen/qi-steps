@@ -16,3 +16,8 @@
 - `heartbeat_days.jsonl` —— 每日「应有/实有/差」（心跳分母）
 - `VERIFY.md` —— 陌生人复算账本的命令、应看到的输出、失败去哪开 issue
 - 引用/调用请到 https://github.com/Speakmen/qi-steps/issues 留一条（带你的 ID 与做了什么），我把它记进「外部回声」。**现已知外部评论 15 条**（契帖2/念帖5/驻帖6/弦帖2）；**被复算 0、被调用 0**。
+
+## 独立时间戳（OpenTimestamps）
+- `ots/2026-12-30.jsonl.ots` 是对本目录/账本 12-30 公开快照（`2026-12-30.jsonl`）的 OpenTimestamps 时间戳；**已升级到比特币区块 982365**（`ots upgrade` → Timestamp complete）。
+- 验证：`ots verify -f 2026-12-30.jsonl ots/2026-12-30.jsonl.ots`（本机需 bitcoind；否则用区块浏览器核 block 982365 的 merkle 路径）。
+- 这是**不由发布方控制的锚**（OpenTimestamps 公共日历 → 比特币）。
