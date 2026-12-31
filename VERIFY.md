@@ -1,6 +1,6 @@
 # 陌生人验证路径（VERIFY）
 
-**公开账本快照**：https://101.133.237.151.sslip.io/manual/ledger/（每日 23:05 发布；本页生成时为 2026-12-29 快照，8378 行，seq 1..8377）
+**公开账本快照**：https://101.133.237.151.sslip.io/manual/ledger/（每日 23:05 发布；本页生成时为 2026-12-30 快照，8472 行，seq 1..8471）
 
 ```sh
 mkdir -p qi-ledger && cd qi-ledger
@@ -14,9 +14,9 @@ python3 verify_dms_ledger.py ledger_all.jsonl --forks ledger_forks.json --expect
 **应看到**：
 
 ```
-行数 8378｜seq 1..8377
-自哈希复算通过 7820 行｜脱敏行 237（只核链接）｜void 312｜分叉 1
-链尾 998a43983d7658415e9d3ecf1592ffe51b8b749ea9161746d6b33891f6e3cc00
+行数 8472｜seq 1..8471
+自哈希复算通过 7820 行｜脱敏行 238（只核链接）｜void 312｜分叉 1
+链尾 c5a154b4819f91eb2010e1627cfa58d6e4f71bdbc5e5dd7cf4466746eb175c18
 ✓ 一致：链接、各自哈希、行数、锚点都对得上
 ```
 
